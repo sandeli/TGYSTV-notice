@@ -1,1 +1,10 @@
-{"push": false, "force": false, "versionCode": 197, "versionName": "5.4.5-builtin", "notes": "", "file": "apk-builtin/TGYS-TV-5.4.5-builtin-android5.apk", "size": 1616446, "sha256": "1da5ad8242329715fc307e5b39f07dd922227f5cdd84990fba3e85c35a2b2a73"}
+{
+  "push": true,
+  "force": false,
+  "versionCode": 225,
+  "versionName": "5.4.33-builtin",
+  "notes": "TGYS TV 5.4.33 更新\n1. 播错了：全屏底栏新增「播错了」，点一下排除当前源并立即换源\n2. 选源更准：本机记录各源播放质量，自动选源优先挑靠谱的\n3. 仅看可播：搜索页新增开关，只显示探活通过的源\n4. 首页焕新：类目内容扩充，每次打开自动更新订阅\n5. 剧照背景：电视小窗播放页新增豆瓣剧照背景\n6. 历史横版卡：观看历史改横版卡片，带进度条和集数\n7. 弹幕更顺滑，修复一些问题",
+  "file": "apk-builtin/TGYS-TV-5.4.33-builtin-android5.apk",
+  "size": 1627517,
+  "sha256": "03e22a89175112405a4b4276f9640ab0e19eaeb9cda055f387d3319d8ccd8dfd"
+}
