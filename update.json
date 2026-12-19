@@ -1,10 +1,10 @@
 {
   "push": true,
   "force": false,
-  "versionCode": 225,
-  "versionName": "5.4.33",
-  "notes": "TGYS TV 5.4.33 更新\n1. 播错了：全屏底栏新增「播错了」，点一下排除当前源并立即换源\n2. 选源更准：本机记录各源播放质量，自动选源优先挑靠谱的\n3. 仅看可播：搜索页新增开关，只显示探活通过的源\n4. 修复一些问题",
-  "file": "apk/TGYS-TV-5.4.33.apk",
-  "size": 1626975,
-  "sha256": "b313d8e1cf7e583b706742e08a1d967d20633c7d9b3a5b0375d5e8687b921f4f"
+  "versionCode": 226,
+  "versionName": "5.4.34",
+  "notes": "TGYS TV 5.4.34 更新\n1. 弹幕更稳：主备弹幕接口同时请求，主接口挂了备用立刻顶上\n2. 修复一些问题",
+  "file": "apk/TGYS-TV-5.4.34.apk",
+  "size": 1627038,
+  "sha256": "7a193aedc726ad17a90f99118c4be2ec2d009ecc3fb3a4f1d2433d5ad67619f9"
 }
