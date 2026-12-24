@@ -1,10 +1,10 @@
 {
   "push": true,
   "force": false,
-  "versionCode": 227,
-  "versionName": "5.4.35-builtin",
-  "notes": "TGYS TV 5.4.35 更新\n1. 小窗也能看弹幕：固定两行显示，字号适配小窗，全屏保持原设置\n2. 弹幕匹配更全：同名剧有多个版本时依次尝试，减少有剧无弹幕\n3. 弹幕加载失败会自动重试，不再整集没弹幕\n4. 修复一些问题",
-  "file": "apk-builtin/TGYS-TV-5.4.35-builtin-android5.apk",
-  "size": 1627947,
-  "sha256": "70317c4a920466bd01b14131ce72df94d3c21c1ca8b18801890223007249f8b8"
+  "versionCode": 228,
+  "versionName": "5.4.36-builtin",
+  "notes": "TGYS TV 5.4.36 更新\n1. 全屏标题栏显示当前线路名，一眼看清在用哪条线\n2. 修复一些问题",
+  "file": "apk-builtin/TGYS-TV-5.4.36-builtin-android5.apk",
+  "size": 1627921,
+  "sha256": "d51ef45f9c21269acbef5b98bb6682347ec85e5ede8ad9bfdde05589f0dffbd3"
 }
