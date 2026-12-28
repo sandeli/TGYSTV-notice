@@ -1,10 +1,10 @@
 {
-  "push": true,
-  "force": false,
-  "versionCode": 228,
-  "versionName": "5.4.36",
-  "notes": "TGYS TV 5.4.36 更新\n1. 全屏标题栏显示当前线路名，一眼看清在用哪条线\n2. 修复一些问题",
-  "file": "apk/TGYS-TV-5.4.36.apk",
-  "size": 1627373,
-  "sha256": "213e4a554e5faf185d719938590c5aa1b34110d60e7fe3255ff37ec047ec9f0e"
+ "push": true,
+ "force": false,
+ "versionCode": 229,
+ "versionName": "5.4.37",
+ "notes": "TGYS TV 5.4.37 更新\n1. 首页片单每次打开自动更新到最新\n2. 修复一些问题",
+ "file": "TGYS-TV-5.4.37-android5.apk",
+ "size": 1627511,
+ "sha256": "c8adb98f81e477b97740947318f0a835fd8b3cba33bc3625d6806ae5acd194b6"
 }
