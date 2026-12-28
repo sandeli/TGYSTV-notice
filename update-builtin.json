@@ -4,7 +4,7 @@
  "versionCode": 229,
  "versionName": "5.4.37-builtin",
  "notes": "TGYS TV 5.4.37 更新\n1. 首页片单每次打开自动更新到最新\n2. 修复一些问题",
- "file": "TGYS-TV-5.4.37-builtin-android5.apk",
+ "file": "apk-builtin/TGYS-TV-5.4.37-builtin-android5.apk",
  "size": 1628168,
  "sha256": "f0dbb623e9c22bfd1623cf9c995af55260686104604767fc7ea757131c93f04a"
 }
