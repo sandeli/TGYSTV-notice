@@ -1,10 +1,10 @@
 {
  "push": true,
  "force": false,
- "versionCode": 229,
- "versionName": "5.4.37",
- "notes": "TGYS TV 5.4.37 更新\n1. 首页片单每次打开自动更新到最新\n2. 修复一些问题",
- "file": "apk/TGYS-TV-5.4.37.apk",
- "size": 1627511,
- "sha256": "c8adb98f81e477b97740947318f0a835fd8b3cba33bc3625d6806ae5acd194b6"
+ "versionCode": 230,
+ "versionName": "5.4.38",
+ "notes": "TGYS TV 5.4.38 更新\n1. 修复弹幕串到同名老剧的问题\n2. 修复一些问题",
+ "file": "apk/TGYS-TV-5.4.38.apk",
+ "size": 1627580,
+ "sha256": "b7714b7b60e779b1d071a6b8174f2272eecebabcc029679ecc5d551aefbc6bec"
 }
