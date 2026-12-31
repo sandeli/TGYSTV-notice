@@ -1,10 +1,10 @@
 {
  "push": true,
  "force": false,
- "versionCode": 232,
- "versionName": "5.4.40-builtin",
- "notes": "TGYS TV 5.4.40 更新\n1. 修复上一版弹幕出不来的问题\n2. 修复一些问题",
- "file": "apk-builtin/TGYS-TV-5.4.40-builtin-android5.apk",
- "size": 1628306,
- "sha256": "d2dd834c428cb6c03e31f5570808451e10801a338c912df473d4448b279a5d55"
+ "versionCode": 233,
+ "versionName": "5.4.41-builtin",
+ "notes": "TGYS TV 5.4.41 更新\n1. 新增画中画：手机全屏点「画中画」缩成小窗继续播放\n2. 新增追更新提醒：看过的剧有新集，历史卡片角标提示更新至第几集\n3. 修复一些问题",
+ "file": "apk-builtin/TGYS-TV-5.4.41-builtin-android5.apk",
+ "size": 1630332,
+ "sha256": "d0d9fee663645f6b4c1d81f671b4e1174aebb3568fa24a69e91fec224fa07988"
 }
