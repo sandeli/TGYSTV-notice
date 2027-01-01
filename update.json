@@ -1,10 +1,10 @@
 {
  "push": true,
  "force": false,
- "versionCode": 234,
- "versionName": "5.4.42",
- "notes": "TGYS TV 5.4.42 更新\n1. 手机小窗焕新：剧照背景，新增海报、片名与简介\n2. 修复一些问题",
- "file": "apk/TGYS-TV-5.4.42.apk",
- "size": 1630255,
- "sha256": "cdaabc6adcd6e3a4ed49ea080b54ebc28c074d8a79b660441eaf4ae9336d9aa2"
+ "versionCode": 235,
+ "versionName": "5.4.43",
+ "notes": "TGYS TV 5.4.43 更新\n1. 弹幕默认全彩，每条随机配色\n2. 修复全屏底栏按钮挤在左边，退出全屏键回到最右边\n3. 修复一些问题",
+ "file": "apk/TGYS-TV-5.4.43.apk",
+ "size": 1630351,
+ "sha256": "c049de06ad677236b49a8462052ea9e4a4243537bc5e027386836a7939bbbf87"
 }
